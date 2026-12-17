@@ -15,7 +15,7 @@
 
     <!-- Tombol dan Navigasi -->
     <string name="back">Kembali</string>
-    <string name="btn_submit">Simpan</string>
+    <string name="btn_submit">Submit</string>
     <string name="retry">Coba Lagi</string>
 
     <!-- Status Aplikasi -->
